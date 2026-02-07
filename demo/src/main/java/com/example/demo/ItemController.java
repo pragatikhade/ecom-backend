@@ -6,6 +6,8 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/items")
+@CrossOrigin(origins = "*", allowedHeaders = "*")
+    
 public class ItemController {
     private ItemRepository repository = new ItemRepository();
 
